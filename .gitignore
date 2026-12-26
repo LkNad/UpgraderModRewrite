@@ -1,0 +1,5 @@
+*.class
+*.pyc
+__pycache__/
+work/x/
+*.jar
